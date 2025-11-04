@@ -1,0 +1,18 @@
+# Google Gemini API (Main dependency)
+google-generativeai>=0.3.0
+
+# Image Processing (needed to handle image uploads)
+pillow>=9.5.0
+
+# Web Framework (Flask backend)
+flask>=2.0.0
+flask-cors>=3.0.0
+
+# Environment Variables (for API key management)
+python-dotenv>=1.0.0
+
+# Text-to-Speech (for audio playback feature)
+gTTS>=2.3.0
+
+# Video Processing (for video caption feature)
+opencv-python>=4.8.0
